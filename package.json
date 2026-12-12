@@ -1,0 +1,23 @@
+{
+  "name": "dz-bot",
+  "version": "1.1.0",
+  "description": "بوت ديسكورد شامل: تكتات، طلبات، بنك، ألعاب، جيفاواي، ترحيب، لفل، حماية، فويس 24/7، قرآن، أغاني، تقديم إدارة، قوانين",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5",
+    "@discordjs/voice": "^0.18.0",
+    "libsodium-wrappers": "^0.7.15",
+    "opusscript": "^0.0.8",
+    "ffmpeg-static": "^5.2.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "optionalDependencies": {
+    "play-dl": "^1.9.7"
+  }
+}
